@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand-primary: #2563EB;
+  --color-feedback-success: #10B981;
+  --color-feedback-error: #EF4444;
+  --color-surface-bg: #F9FAFB;
+  --color-text-main: #111827;
+  --font-sans: var(--font-inter);
+}
+
+:root {
+  --background: var(--color-surface-bg);
+  --foreground: var(--color-text-main);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+}
